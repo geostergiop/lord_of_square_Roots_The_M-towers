@@ -1,5 +1,5 @@
 # The Lord of the Square Roots: The M-towers
-Principal root disambiguation in prime fields p=1mod4
+An attempt for principal root disambiguation in prime fields p=1mod4
 
 Dec 12, 2026 
 

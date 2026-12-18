@@ -1,5 +1,5 @@
 # The Lord of the Square Roots: The M-towers
-An attempt for principal root disambiguation in prime fields p=1mod4
+An attempt for principal root disambiguation in prime fields p=1mod4 using a Chord Walk towards −1 : The discrepancy law Pn = λn ∗ P0 + βn and boundary crossings
 
 Dec 12, 2026 
 
